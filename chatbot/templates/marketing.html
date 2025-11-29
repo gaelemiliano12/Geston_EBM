@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Geston EBM</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='styles_templates.css') }}" />
+  <link rel="icon" href="{{ url_for('static', filename='img/fabicon.png') }}" type="image/x-icon">
+</head>
+
+<body data-username="{{ username }}">
+
+  <header>
+    <a href="{{ url_for('logout') }}" class="logout-header-btn">SALIR</a>
+    <h1>BIENVENIDO A GESTON EBM</h1>
+  </header>
+
+  <main>
+    <div class="main-container">
+     
+      <aside class="chat-history">
+
+
+        <div class="card">
+          <div class="historial-header">
+            <h2>Historial</h2>
+            <button id="nuevo-chat-btn">Nuevo Chat</button>
+          </div>
+          <ul id="historial-conversaciones"></ul>
+        </div>
+
+      </aside>
+
+      <section class="chat-area">
+        <div class="chat-box" id="chat-box">
+          <div class="mensaje bot">
+            ¡Hola {{ username }}! ¿Cómo puedo ayudarte hoy?
+          </div>
+        </div>
+
+        <div class="input-group">
+          <input type="text" id="mensaje" placeholder="¿Cómo puedo ayudarte?" />
+          <button id="enviar-btn">Enviar</button>
+        </div>
+      </section>
+    </div>
+  </main>
+
+
+
+  <script>
+    const USERNAME = "{{ username }}";
+  </script>
+  <script src="{{ url_for('static', filename='chatbot.js') }}"></script>
+</body>
+
+</html>

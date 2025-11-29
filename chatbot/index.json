@@ -1,0 +1,35 @@
+{
+  "base_path": "docs",
+  "areas": [
+    {
+      "id": "finanzas",
+      "nombre": "Finanzas",
+      "carpeta": "finanzas"
+    },
+    {
+      "id": "ventas",
+      "nombre": "Ventas",
+      "carpeta": "ventas"
+    },
+    {
+      "id": "tics",
+      "nombre": "Tecnologías de la Información",
+      "carpeta": "tics"
+    },
+    {
+      "id": "marketing",
+      "nombre": "Marketing",
+      "carpeta": "marketing"
+    },
+    {
+      "id": "recursoshumanos",
+      "nombre": "Recursos Humanos",
+      "carpeta": "recursoshumanos"
+    },
+    {
+      "id": "produccion",
+      "nombre": "Producción",
+      "carpeta": "produccion"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+Flask
+openai
+psycopg2
+bcrypt
+pdfplumber
+pandas
+python-docx
+chromadb
